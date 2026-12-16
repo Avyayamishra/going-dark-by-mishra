@@ -1,0 +1,6 @@
+{
+  "name": "Going Dark by Mishra",
+  "description": "A minimalist dark SQL detective workstation for investigating cases through database queries and linked evidence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
